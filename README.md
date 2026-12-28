@@ -22,4 +22,9 @@ Exit codes: 0 success, 1 could not check, 2 failed, not found or unknown.
 It recognises only a few error patterns, and its advice is a starting point,
 not a confirmed cause. Tests use made-up responses.
 
+## Reproduce a failure
+`node make-failure.mjs` uses a throwaway devnet wallet to send more than it
+holds. Fund it at faucet.solana.com, run it again, then debug the signature.
 
+In my run, the transfer failed with insufficient lamports and the fee was
+still charged.
