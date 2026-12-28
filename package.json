@@ -1,0 +1,21 @@
+{
+  "name": "solana-transaction-debugger",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.6"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "tsc && node --test dist/test/diagnose.test.js",
+    "debug": "tsc && node --env-file=.env dist/src/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "22.9.0",
+    "typescript": "5.6.3"
+  },
+  "dependencies": {
+    "@solana/web3.js": "1.98.0"
+  }
+}
